@@ -1,0 +1,392 @@
+
+body {
+    margin: 0;
+    background: #1D2228;
+    font-family: "Eiko", "PP Eiko", serif;
+}
+
+
+.navbar {
+    width: 100%;
+    height: 90px;
+    background: #1A1A1A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: #E2E0DA;
+    padding: 12px 40px;
+    border-radius: 12px;
+    font-size: 24px;
+    color: #353B41;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.nav-btn:hover {
+    background: #CFCBC4;
+}
+
+.bodytext-page {
+    position: relative;
+    padding-top: 200px;
+    z-index: 1;
+}
+
+.block1-bg {
+    top: 354px;
+    left: 78px;
+    width: 1304px;
+    height: 715px;
+}
+
+.block2-bg {
+    top: 2011px;
+    left: 49px;
+    width: 1304px;
+    height: 504px;
+}
+
+.block3-bg {
+    top: 2590px;
+    left: 49px;
+    width: 1304px;
+    height: 624px;
+}
+
+
+.text-block {
+    position: flex;
+    background: #F2E5DC;
+    border: 8px solid #4A3E59;
+    padding: 56px 27px;
+    font-family: "Eiko", "PP Eiko", serif;
+    font-size: 24px;
+    box-sizing: border-box;
+    z-index: 2;
+}
+
+
+.text-block,
+.side-text {
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.text-block p,
+.side-text p {
+    position: relative;
+    z-index: 1;
+}
+
+.block1 {
+    top: 433px;
+    left: 138px;
+    width: 1208px;
+    height: 581px;
+}
+
+.block2 {
+    top: 2064px;
+    left: 109px;
+    width: 1208px;
+    height: 410px;
+    font-style: italic;
+}
+
+.block3 {
+    top: 2646px;
+    left: 109px;
+    width: 1208px;
+    height: 525px;
+    font-weight: 900;
+}
+
+.side-color {
+    position: absolute;
+    border: 14px solid #2F2742;
+    background: #2F2742;
+    box-shadow: 0 4px 4px rgba(0,0,0,0.7);
+}
+
+.left-bg {
+    top: 1138px;
+    left: -41px;
+    width: 642px;
+    height: 753px;
+}
+
+.right-bg {
+    top: 1138px;
+    left: 816px;
+    width: 657px;
+    height: 753px;
+}
+
+.side-text {
+    position: absolute;
+    background: #F2E5DC;
+    border: 8px solid #4A3E59;
+    outline-offset: -8px;
+    padding: 41px 30px;
+    width: 580px;
+    height: 680px;
+    font-family: "Eiko", "PP Eiko", serif;
+    font-size: 20px;
+    box-sizing: border-box;
+    z-index: 2;
+}
+
+.side-text.left {
+    top: 1179px;
+    left: -8px;
+    font-weight: 100;
+}
+
+.side-text.right {
+    top: 1179px;
+    left: 850px;
+    font-weight: 900;
+}
+
+
+.bodytext-page {
+    width: 100%;
+    position: relative;
+    padding-top: 200px;
+}
+
+/* Title */
+
+.bt-title-border {
+    width: 1162px;
+    height: 118px;
+    background: #212830;
+    border: 8px solid #B0802C;
+    margin: 0 auto;
+}
+
+.bt-title {
+    text-align: center;
+    font-size: 85px;
+    font-family: "PP Eiko", serif;
+    font-weight: 500;
+    color: white;
+    margin-top: -110px;
+    margin-bottom: 100px;
+}
+
+.bt-textbox {
+    width: 1200px;
+    margin: 80px auto;
+    background: #F2E5DC;
+    border: 8px solid #4A3E59;
+    padding: 50px;
+    font-family: "PP Eiko", serif;
+    font-size: 24px;
+    line-height: 1.6;
+    box-sizing: border-box;
+}
+
+.bt-textbox.italic {
+    font-style: italic;
+    font-weight: 300;
+}
+
+.bt-textbox.bold {
+    font-weight: 900;
+    font-style: italic;
+}
+
+
+
+.bt-side-row {
+    width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    margin: 80px auto 160px auto;
+}
+
+.bt-side-text {
+    width: 48%;
+    background: #F2E5DC;
+    border: 8px solid #4A3E59;
+    padding: 40px;
+    font-family: "PP Eiko", serif;
+    font-size: 20px;
+    line-height: 1.6;
+    box-sizing: border-box;
+}
+
+.bt-side-text.thin {
+    font-weight: 100;
+}
+
+.bt-side-text.heavy {
+    font-weight: 900;
+}
+
+.bodytext-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background:
+        radial-gradient(circle 56px at 6% 12%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 48px at 22% 8%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 42px at 40% 18%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 50px at 62% 10%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 44px at 80% 22%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 38px at 88% 38%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 46px at 12% 50%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 40px at 30% 62%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 50px at 54% 60%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 36px at 76% 72%, #f5f0e6 98%, transparent 100%),
+
+        radial-gradient(circle 28px at 8% 78%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 26px at 48% 30%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 30px at 68% 42%, #f5f0e6 98%, transparent 100%),
+
+        radial-gradient(circle 12px at 15% 40%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 10px at 45% 25%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 14px at 80% 50%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 12px at 55% 80%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 10px at 34% 84%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 8px at 72% 16%, #f5f0e6 98%, transparent 100%),
+
+        repeating-radial-gradient(circle at 50% 50%,
+            rgba(212, 176, 89, 0.32) 0 8px,
+            transparent 8px 22px);
+
+    opacity: 0.28;
+    background-size: 900px 900px;
+}
+
+.bt-textbox,
+.bt-side-text,
+.bt-title,
+.bt-title-border {
+    position: relative;
+    z-index: 2;
+}
+
+
+.bt-textbox {
+    position: relative;
+    width: 95%;
+    max-width: 1150px; 
+    margin: 60px auto;
+    background: #F2E5DC;
+    border: 8px solid #4A3E59;
+    padding: 50px;
+    font-family: "PP Eiko", serif;
+    font-size: 24px;
+    line-height: 1.6;
+    box-sizing: border-box;
+    z-index: 7;
+
+    transform: rotate(-1.5deg) skewX(-1deg);
+
+    box-shadow: 6px 6px 18px rgba(0,0,0,0.25);
+    transition: transform 0.4s ease;
+}
+
+.bt-textbox:nth-of-type(odd) {
+    transform: rotate(1.5deg) skewX(1deg);
+}
+
+.bt-textbox:hover {
+    transform: scale(1.02) rotate(0deg) skewX(0deg);
+    z-index: 9;
+    box-shadow: 0px 0px 28px rgba(0,0,0,0.4);
+}
+
+.bt-textbox.italic {
+    margin-left: 4%;
+    margin-right: 4%;
+    margin-top: 40px;
+}
+
+.bt-textbox.bold {
+    margin-left: auto;
+    margin-right: 4%;
+    width: 95%;
+    max-width: 1150px;
+    
+    transform: rotate(2deg) skewX(1.2deg);
+    box-shadow: 6px 6px 18px rgba(0,0,0,0.25);
+
+    position: relative;
+    left: 3%; 
+    top: -30px;
+}
+
+.bt-textbox.bold:hover {
+    transform: scale(1.02) rotate(0deg) skewX(0deg);
+    z-index: 9;
+    box-shadow: 0px 0px 28px rgba(0,0,0,0.4);
+}
+
+.bt-side-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 4%;
+    margin-top: -10px;
+    margin-bottom: 60px;
+}
+
+.bt-side-text {
+    width: 48%;
+    background: #F2E5DC;
+    border: 8px solid #4A3E59;
+    padding: 40px;
+    font-family: "PP Eiko", serif;
+    font-size: 20px;
+    line-height: 1.6;
+    box-sizing: border-box;
+    position: relative;
+    box-shadow: 6px 6px 18px rgba(0,0,0,0.3);
+    transform-origin: center;
+    transition: transform 0.4s ease;
+}
+
+.bt-side-text.left {
+    transform: rotate(-2deg);
+}
+
+.bt-side-text.right {
+    transform: rotate(2deg);
+}
+
+.bt-side-text:hover {
+    transform: rotate(0deg) scale(1.04);
+    z-index: 8;
+}
+
+.bt-textbox p,
+.bt-side-text p {
+    position: relative;
+}
+
+.bt-textbox p:after,
+.bt-side-text p:after {
+    content: "";
+    position: absolute;
+    height: 4px;
+    width: 100%;
+    background: #E04C2F;
+    bottom: -14px;
+    left: 0;
+    transform: skewX(-10deg);
+}
+
+

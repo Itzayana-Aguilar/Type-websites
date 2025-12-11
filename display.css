@@ -1,0 +1,168 @@
+
+body {
+    margin: 0;
+    background: #1D2228;
+    font-family: "Eiko", "PP Eiko", serif;
+
+    overflow-x: hidden;
+}
+
+
+.navbar {
+    width: 100%;
+    height: 90px;
+    background: #1A1A1A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: #E2E0DA;
+    padding: 12px 40px;
+    border-radius: 12px;
+    font-size: 24px;
+    color: #353B41;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.nav-btn:hover {
+    background: #CFCBC4;
+}
+
+.display-showcase {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    padding: 0;
+}
+
+.display-word {
+    position: absolute;
+    line-height: 1;
+    color: #F3EDE2;
+    text-transform: uppercase;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.word1 {
+    font-size: 14vw;
+    left: -10%;
+    top: 5%;
+    letter-spacing: -2px;
+    animation: slideRight 6s ease-in-out infinite alternate;
+}
+
+.word2 {
+    font-size: 100px;
+    left: 65%;
+    top: -15%;
+    transform: rotate(-15deg);
+    color: #C7A243;
+    animation: floatUp 5s ease-in-out infinite alternate;
+}
+
+.word3 {
+    font-size: 18vw;
+    left: 50%;
+    top: 40%;
+    transform: translateX(-50%);
+    text-shadow: 4px 4px 8px rgba(0,0,0,0.6);
+    animation: pulse 4s ease-in-out infinite alternate;
+}
+
+/* 4 — POWER sticks out */
+.word4 {
+    font-size: 30vw;
+    left: -30%;
+    top: 50%;
+    transform: rotate(10deg);
+    color: #E04C2F;
+    animation: zoom 7s ease-in-out infinite alternate;
+}
+
+.word5 {
+    font-size: 28vw;
+    right: -20%;
+    bottom: 5%;
+    text-shadow: 6px 6px 12px rgba(0,0,0,0.7);
+    animation: slideLeft 6s ease-in-out infinite alternate;
+}
+
+@keyframes slideRight {
+    to { left: 15%; }
+}
+
+@keyframes slideLeft {
+    to { right: 15%; }
+}
+
+@keyframes floatUp {
+    to { top: 10%; transform: rotate(-15deg) translateY(-20px); }
+}
+
+@keyframes pulse {
+    to { font-size: 22vw; }
+}
+
+@keyframes zoom {
+    to { font-size: 36vw; }
+}
+
+.bodytext-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    
+    background:
+        radial-gradient(circle 56px at 6% 12%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 48px at 22% 8%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 42px at 40% 18%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 50px at 62% 10%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 44px at 80% 22%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 38px at 88% 38%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 46px at 12% 50%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 40px at 30% 62%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 50px at 54% 60%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 36px at 76% 72%, #f5f0e6 98%, transparent 100%),
+
+        radial-gradient(circle 28px at 8% 78%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 26px at 48% 30%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 30px at 68% 42%, #f5f0e6 98%, transparent 100%),
+
+        radial-gradient(circle 12px at 15% 40%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 10px at 45% 25%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 14px at 80% 50%, #f5f0e6 98%, transparent 100%),
+        radial-gradient(circle 12px at 55% 80%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 10px at 34% 84%, #e94a2f 98%, transparent 100%),
+        radial-gradient(circle 8px at 72% 16%, #f5f0e6 98%, transparent 100%),
+
+        repeating-radial-gradient(circle at 50% 50%,
+            rgba(212, 176, 89, 0.32) 0 8px,
+            transparent 8px 22px);
+
+    opacity: 0.28;
+    background-size: 900px 900px;
+}
+
+.bt-textbox,
+.bt-side-text,
+.bt-title,
+.bt-title-border {
+    position: relative;
+    z-index: 2;
+}
+
+.bodytext-page {
+    position: relative;
+    padding-top: 200px;
+    z-index: 1;
+}
